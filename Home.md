@@ -5,6 +5,8 @@ This chat application is a real-time messaging platform built using Next.js for 
 # Architecture
 The application follows a client-server model with WebSockets for real-time messaging.
 
+![image](https://github.com/user-attachments/assets/e1734cc5-a1a9-421c-9f62-a92c4444463d)
+
 ## Tech Stack:
 * Frontend: Next.js (React framework)
 * Backend: Flask (Python) with REST API and WebSockets
